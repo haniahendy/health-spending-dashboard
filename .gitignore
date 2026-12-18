@@ -1,0 +1,4 @@
+data/raw_*.json
+data/panel.csv
+__pycache__/
+*.pyc
